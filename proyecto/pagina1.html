@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Oficial - Autos y Motos</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <!-- Tu archivo CSS externo -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="d-flex flex-column min-vh-100 bg-dark text-white">
+
+    <!-- CARRUSEL DE FONDO: SOLO DOS LOGOS (APEX Y TOYOSA) -->
+    <div id="carruselFondo" class="carousel slide carousel-fade carrusel-fondo" data-bs-ride="carousel" data-bs-interval="3000" data-bs-pause="false">
+        <div class="carousel-inner h-100">
+            
+            <!-- Slide 1: Logo APEX -->
+            <div class="carousel-item active h-100">
+                <div class="slide-logo-fondo fondo-apex">
+                    <svg class="logo-gigante" viewBox="0 0 360 160" aria-label="Fondo Logo Apex">
+                        <polygon points="180,12 340,142 20,142" fill="none" stroke="rgba(0,168,255,0.35)" stroke-width="8"/>
+                        <text x="180" y="122" text-anchor="middle" fill="rgba(0,168,255,0.35)" font-family="Arial, sans-serif" font-weight="900" font-size="48" letter-spacing="10">APEX</text>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Slide 2: Logo TOYOSA -->
+            <div class="carousel-item h-100">
+                <div class="slide-logo-fondo fondo-toyosa">
+                    <svg class="logo-gigante" viewBox="0 0 380 150" aria-label="Fondo Logo Toyosa">
+                        <ellipse cx="190" cy="75" rx="175" ry="58" fill="none" stroke="rgba(255,75,75,0.35)" stroke-width="8"/>
+                        <text x="190" y="92" text-anchor="middle" fill="rgba(255,255,255,0.28)" font-family="Arial, sans-serif" font-weight="900" font-size="52" letter-spacing="8">TOYOSA</text>
+                    </svg>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- CAPA OSCURA SOBRE EL CARRUSEL -->
+    <div class="capa-oscura-fondo"></div>
+
+    <!-- ENCABEZADO CON EMBLEMAS DE GWM Y TOYOSA -->
+    <header class="encabezado-principal py-3 px-4 position-relative z-2">
+        <div class="container d-flex justify-content-between align-items-center">
+            
+            <!-- Bloque izquierdo: Emblemas GWM y Toyosa + Título -->
+            <div class="d-flex align-items-center gap-3">
+                <div class="d-flex align-items-center gap-2">
+                    <!-- Emblema GWM arriba -->
+                    <div class="badge-header badge-gwm" title="GWM">
+                        <svg viewBox="0 0 90 40" class="svg-header">
+                            <rect x="2" y="2" width="86" height="36" rx="6" fill="none" stroke="#c8d3e6" stroke-width="2"/>
+                            <text x="45" y="26" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" font-size="18" letter-spacing="2">GWM</text>
+                        </svg>
+                    </div>
+
+                    <!-- Emblema Toyosa arriba -->
+                    <div class="badge-header badge-toyosa" title="Toyosa">
+                        <svg viewBox="0 0 96 40" class="svg-header">
+                            <ellipse cx="48" cy="20" rx="44" ry="15" fill="none" stroke="#ff5c5c" stroke-width="2"/>
+                            <text x="48" y="25" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="12" letter-spacing="1">TOYOSA</text>
+                        </svg>
+                    </div>
+                </div>
+
+                <div>
+                    <h1 class="titulo-header m-0">IMÁGENES Y CATÁLOGO</h1>
+                    <span class="subtitulo-header d-none d-sm-inline">GWM × Apex · Toyosa × Yamaha</span>
+                </div>
+            </div>
+
+           
+        </div>
+    </header>
+
+   
+    <!-- CONTENIDO PRINCIPAL: AUTOS (GWM + APEX) Y MOTOS (TOYOSA + YAMAHA) -->
+    <main class="container my-auto py-5 flex-fill d-flex flex-column align-items-center justify-content-center position-relative z-2">
+        <div class="row g-5 justify-content-center text-center w-100">
+
+            <!-- RECUADRO AUTOS: GWM + APEX -->
+            <div class="col-12 col-sm-6 col-md-5 d-flex flex-column align-items-center">
+                <a href="file:///C:/Users/Jaime%20Ramos/Desktop/proyecto/paginade1gwm.html" class="tarjeta-enlace">
+                    <div class="caja-vehiculo caja-autos-logo">
+                        <span class="etiqueta-modelo">GWM · APEX</span>
+                        <div class="logo-dupla">
+                            <!-- Emblema GWM -->
+                            <div class="marca-item">
+                                <svg class="svg-logo" viewBox="0 0 120 48" aria-label="Logo GWM">
+                                    <rect x="3" y="3" width="114" height="42" rx="8" fill="none" stroke="#c8d3e6" stroke-width="2.5"/>
+                                    <text x="60" y="31" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" font-size="24" letter-spacing="3">GWM</text>
+                                </svg>
+                                <span class="nombre-marca">Great Wall</span>
+                            </div>
+
+                            <span class="separador-x">×</span>
+
+                            <!-- Emblema Apex -->
+                            <div class="marca-item">
+                                <svg class="svg-logo" viewBox="0 0 120 48" aria-label="Logo Apex">
+                                    <polygon points="60,5 112,42 8,42" fill="none" stroke="#00a8ff" stroke-width="3"/>
+                                    <text x="60" y="37" text-anchor="middle" fill="#00a8ff" font-family="Arial, sans-serif" font-weight="800" font-size="14" letter-spacing="2">APEX</text>
+                                </svg>
+                                <span class="nombre-marca">Apex</span>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="etiqueta-categoria">AUTOS</span>
+                </a>
+            </div>
+
+            <!-- RECUADRO MOTOS: TOYOSA + YAMAHA -->
+            <div class="col-12 col-sm-6 col-md-5 d-flex flex-column align-items-center">
+                <a href="file:///C:/Users/Jaime%20Ramos/Desktop/Motos/MARCAS%20DE%20MOTOS/YAMAHA.HTML" class="tarjeta-enlace">
+                    <div class="caja-vehiculo caja-moto">
+                        <span class="etiqueta-modelo badge-moto">TOYOSA · YAMAHA</span>
+                        <div class="logo-dupla">
+                            <!-- Emblema Toyosa -->
+                            <div class="marca-item">
+                                <svg class="svg-logo" viewBox="0 0 120 48" aria-label="Logo Toyosa">
+                                    <ellipse cx="60" cy="24" rx="54" ry="18" fill="none" stroke="#ff5c5c" stroke-width="2.5"/>
+                                    <text x="60" y="29" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="800" font-size="15" letter-spacing="1.5">TOYOSA</text>
+                                </svg>
+                                <span class="nombre-marca">Toyosa</span>
+                            </div>
+
+                            <span class="separador-x separador-moto">×</span>
+
+                            <!-- Emblema Yamaha -->
+                            <div class="marca-item">
+                                <svg class="svg-logo" viewBox="0 0 120 48" aria-label="Logo Yamaha">
+                                    <circle cx="60" cy="24" r="20" fill="none" stroke="#ff3b3b" stroke-width="2.5"/>
+                                    <line x1="44" y1="15" x2="76" y2="33" stroke="#ffffff" stroke-width="2.2"/>
+                                    <line x1="76" y1="15" x2="44" y2="33" stroke="#ffffff" stroke-width="2.2"/>
+                                    <line x1="60" y1="6" x2="60" y2="42" stroke="#ffffff" stroke-width="2.2"/>
+                                </svg>
+                                <span class="nombre-marca">Yamaha</span>
+                            </div>
+                        </div>
+                    </div>
+                    <span class="etiqueta-categoria">MOTOS</span>
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer-principal text-white py-3 mt-auto position-relative z-2">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <p class="mb-2 mb-md-0 small text-secondary">&copy; 2026 Catálogo Automotriz. Todos los derechos reservados.</p>
+            <div class="d-flex gap-3 fs-5">
+                <a href="https://facebook.com" target="_blank" class="icono-red"><i class="bi bi-facebook"></i></a>
+                <a href="https://linkedin.com" target="_blank" class="icono-red"><i class="bi bi-linkedin"></i></a>
+                <a href="https://instagram.com" target="_blank" class="icono-red"><i class="bi bi-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

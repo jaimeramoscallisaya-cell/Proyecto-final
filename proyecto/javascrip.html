@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotización Oficial - GWM · Apex Bolivia</title>
+
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- SweetAlert2 CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <script>
+        function procesarCotizacion() {
+            const form = document.forms["formCotizacion"];
+
+            // 1. Nombre completo
+            const nombre = form.elements["nombre"].value;
+
+            // 2. Correo electrónico
+            const email = form.elements["email"].value;
+
+            // 3. Celular / WhatsApp
+            const telefono = form.elements["telefono"].value;
+
+            // 4. Sucursal
+            const ciudad = form.elements["ciudad"].value;
+
+            // 5. Modelo seleccionado
+            const modelo = form.elements["modelo"].value;
+
+            // 6. Tracción (radio)
+            let traccion = "";
+            if (form.elements["traccion"][0].checked) traccion = "4x2";
+            if (form.elements["traccion"][1].checked) traccion = "4x4";
+
+            // 7. Transmisión (select)
+            const transmision = form.elements["transmision"].value;
+
+            // 8. Color preferido (select)
+            const color = form.elements["color"].value;
+
+            // 9. Forma de pago (radio)
+            let pago = "";
+            if (form.elements["pago"][0].checked) pago = "Al Contado";
+            if (form.elements["pago"][1].checked) pago = "Crédito / Financiamiento Bancario";
+
+            // 10. Accesorios adicionales (checkbox)
+            let accesorios = "";
+            const extras = form.elements["accesorios"];
+            for (let i = 0; i < extras.length; i++) {
+                if (extras[i].checked) accesorios += "- " + extras[i].value + "<br>";
+            }
+            if (accesorios === "") accesorios = "Ninguno (Equipamiento de fábrica)";
+
+            // Mostrar resumen con SweetAlert2
+            Swal.fire({
+                title: '<strong>Resumen de Cotización GWM</strong>',
+                html: `
+                    <div style="text-align: left; font-size: 0.95rem;">
+                        <b>Cliente:</b> ${nombre}<br>
+                        <b>Correo:</b> ${email}<br>
+                        <b>Celular:</b> ${telefono}<br>
+                        <b>Sucursal:</b> ${ciudad}<br>
+                        <hr>
+                        <b>Modelo:</b> ${modelo}<br>
+                        <b>Tracción:</b> ${traccion}<br>
+                        <b>Transmisión:</b> ${transmision}<br>
+                        <b>Color:</b> ${color}<br>
+                        <b>Forma de Pago:</b> ${pago}<br>
+                        <b>Accesorios Extra:</b><br>${accesorios}
+                    </div>
+                `,
+                icon: 'success',
+                confirmButtonText: 'Aceptar',
+                confirmButtonColor: '#0d6efd'
+            });
+
+            return false; // Evita que la página se recargue
+        }
+    </script>
+</head>
+
+<body class="d-flex flex-column min-vh-100 bg-black text-light">
+
+    <!-- HEADER -->
+    <header class="bg-dark border-bottom border-primary border-2 py-3 px-4 shadow sticky-top">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center gap-2">
+            <a href="index.html" class="text-decoration-none d-flex align-items-center gap-2">
+                <span class="badge bg-primary text-white fs-6 px-2 py-1">GWM</span>
+                <h4 class="fw-bold text-white m-0">APEX <span class="text-primary">MOTORS</span></h4>
+            </a>
+
+            <nav class="d-flex align-items-center gap-2">
+               
+                <a href="file:///C:/Users/Jaime%20Ramos/Desktop/proyecto/paginade1gwm.html" class="btn btn-sm btn-outline-primary">
+                    <i class="bi bi-house-door me-1"></i>Inicio
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- CONTENIDO PRINCIPAL -->
+    <main class="container my-5 flex-fill">
+        <div class="row justify-content-center">
+            <div class="col-lg-7 col-md-9">
+
+                <div class="text-center mb-4">
+                    <h2 class="fw-bold text-white">
+                        <i class="bi bi-file-earmark-check text-primary me-2"></i>Cotizador Oficial GWM
+                    </h2>
+                    <p class="text-secondary">Completa tus datos y configura el vehículo de tu interés</p>
+                </div>
+
+                <form name="formCotizacion" onsubmit="return procesarCotizacion()"
+                    class="border border-primary rounded-3 p-4 bg-dark shadow-lg">
+
+                    <!-- Nombre -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Nombre del cliente</label>
+                        <input type="text" name="nombre" class="form-control" placeholder="Ej. Carlos Mamani" required>
+                    </div>
+
+                    <!-- Correo electrónico -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Correo electrónico</label>
+                        <input type="email" name="email" class="form-control" placeholder="ejemplo@correo.com" required>
+                    </div>
+
+                    <!-- Celular -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Número de celular / WhatsApp</label>
+                        <input type="tel" name="telefono" class="form-control" placeholder="Ej. 71234567" required>
+                    </div>
+
+                    <!-- Ciudad / Sucursal -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Sucursal de atención</label>
+                        <select name="ciudad" class="form-select">
+                            <option>La Paz</option>
+                            <option>El Alto</option>
+                            <option>Cochabamba</option>
+                            <option>Santa Cruz</option>
+                        </select>
+                    </div>
+
+                    <!-- Modelo -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Modelo GWM</label>
+                        <select name="modelo" class="form-select">
+                            <option>GWM Poer ($us 26,900)</option>
+                            <option>GWM Wingle 5 ($us 19,800)</option>
+                            <option>GWM Wingle 7 ($us 22,500)</option>
+                            <option>Haval H6</option>
+                            <option>Haval H9</option>
+                            <option>Haval Drago</option>
+                            <option>Tank 300 ($us 38,500)</option>
+                            <option>Tank 400 ($us 45,500)</option>
+                            <option>Tank 500 ($us 54,900)</option>
+                        </select>
+                    </div>
+
+                    <!-- Tracción (radio) -->
+                    <label class="form-label fw-semibold">Tipo de tracción</label>
+                    <div class="form-check">
+                        <input type="radio" name="traccion" class="form-check-input">
+                        <label class="form-check-label">4x2</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input type="radio" name="traccion" class="form-check-input" checked>
+                        <label class="form-check-label">4x4</label>
+                    </div>
+
+                    <!-- Transmisión -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Transmisión</label>
+                        <select name="transmision" class="form-select">
+                            <option>Mecánica</option>
+                            <option>Automática</option>
+                        </select>
+                    </div>
+
+                    <!-- Color -->
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Color preferido</label>
+                        <select name="color" class="form-select">
+                            <option>Blanco</option>
+                            <option>Negro</option>
+                            <option>Gris / Plata</option>
+                            <option>Azul</option>
+                            <option>Verde Oscuro</option>
+                            <option>Rojo</option>
+                        </select>
+                    </div>
+
+                    <!-- Forma de pago (radio) -->
+                    <label class="form-label fw-semibold">Forma de pago</label>
+                    <div class="form-check">
+                        <input type="radio" name="pago" class="form-check-input" checked>
+                        <label class="form-check-label">Al Contado</label>
+                    </div>
+                    <div class="form-check mb-3">
+                        <input type="radio" name="pago" class="form-check-input">
+                        <label class="form-check-label">Crédito / Financiamiento Bancario</label>
+                    </div>
+
+                    <!-- Accesorios (checkbox) -->
+                    <label class="form-label fw-semibold">Accesorios adicionales</label>
+                    <div class="form-check">
+                        <input type="checkbox" name="accesorios" class="form-check-input" value="Protector de tolva">
+                        <label class="form-check-label">Protector de tolva</label>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" name="accesorios" class="form-check-input" value="Barras antivuelco / Portaequipaje">
+                        <label class="form-check-label">Barras antivuelco / Portaequipaje</label>
+                    </div>
+                    <div class="form-check">
+                        <input type="checkbox" name="accesorios" class="form-check-input" value="Láminas de seguridad">
+                        <label class="form-check-label">Láminas de seguridad</label>
+                    </div>
+                    <div class="form-check mb-4">
+                        <input type="checkbox" name="accesorios" class="form-check-input" value="Defensa delantera / Winche">
+                        <label class="form-check-label">Defensa delantera / Winche</label>
+                    </div>
+
+                    <!-- Botones -->
+                    <div class="d-flex justify-content-between">
+                        <button type="submit" class="btn btn-primary fw-bold px-4">
+                            <i class="bi bi-send me-1"></i>Cotizar Vehículo
+                        </button>
+                        <button type="reset" class="btn btn-outline-danger">
+                            <i class="bi bi-trash me-1"></i>Limpiar
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-light border-top border-primary border-2 py-3 mt-auto">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+            <p class="mb-2 mb-md-0 small text-secondary">&copy; 2026 <span class="text-primary fw-semibold">GWM · Apex Bolivia</span>. Todos los derechos reservados.</p>
+            <div class="d-flex gap-3 fs-5">
+                <a href="https://facebook.com" target="_blank" class="text-primary"><i class="bi bi-facebook"></i></a>
+                <a href="https://whatsapp.com" target="_blank" class="text-primary"><i class="bi bi-whatsapp"></i></a>
+                <a href="https://instagram.com" target="_blank" class="text-primary"><i class="bi bi-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

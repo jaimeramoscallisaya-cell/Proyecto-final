@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Línea de Todo Terreno GWM Tank</title>
+
+    <!-- Bootstrap CSS por internet (CDN) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons por internet (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- Header con Navegación -->
+    <header class="bg-dark shadow-sm sticky-top">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-white" href="todoterreno.html">
+                    <i class="bi bi-compass me-2 text-primary"></i>Todo Terreno Tank
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+                       
+                        <li class="nav-item">
+                            <a class="nav-link" href="#modelos"><i class="bi bi-grid me-1"></i>Modelos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#testimonios"><i class="bi bi-person me-1"></i>Opiniones</a>
+                        </li>
+                    </ul>
+                    <div class="ms-lg-3 mt-3 mt-lg-0 d-flex gap-2">
+                        <a href="file:///C:/Users/Jaime%20Ramos/Desktop/proyecto/paginade1gwm.html" class="btn btn-outline-light fw-semibold">
+                            <i class="bi bi-arrow-left me-1"></i>Volver a GWM
+                        </a>
+                        
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección Hero -->
+    <section id="inicio" class="bg-dark text-white py-5">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-lg-6 text-center text-lg-start mb-5 mb-lg-0">
+                    <h1 class="display-4 fw-bold mb-4">
+                        Línea de <span class="text-primary">Todo Terreno</span> Tank
+                    </h1>
+                    <p class="lead mb-4 opacity-75">
+                        Vehículos off-road con enfoque robusto, tracción capaz y presencia para caminos exigentes,
+                        ripio, pendientes y rutas de aventura con motorización a gasolina.
+                    </p>
+                    <div class="d-grid gap-2 d-sm-flex flex-wrap justify-content-center justify-content-lg-start">
+                        <a href="#modelos" class="btn btn-primary btn-lg px-4 fw-bold">
+                            Ver Modelos Tank
+                        </a>
+                    </div>
+
+                    <!-- Estadísticas -->
+                    <div class="row mt-5 text-center">
+                        <div class="col-4">
+                            <div class="display-6 fw-bold">4x4</div>
+                            <div class="small opacity-75">Tracción Off-Road</div>
+                        </div>
+                        <div class="col-4">
+                            <div class="display-6 fw-bold">Ruta</div>
+                            <div class="small opacity-75">Caminos Exigentes</div>
+                        </div>
+                        <div class="col-4">
+                            <div class="display-6 fw-bold">100%</div>
+                            <div class="small opacity-75">Motor Gasolina</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARRUSEL LISTO PARA TUS IMÁGENES TANK -->
+                <div class="col-lg-6">
+                    <div class="bg-white rounded-3 p-3 p-md-4 shadow-lg">
+                        <div id="carruselTankHero" class="carousel slide" data-bs-ride="carousel">
+                            <!-- Indicadores -->
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#carruselTankHero" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Tank 1"></button>
+                                <button type="button" data-bs-target="#carruselTankHero" data-bs-slide-to="1" aria-label="Tank 2"></button>
+                                <button type="button" data-bs-target="#carruselTankHero" data-bs-slide-to="2" aria-label="Tank 3"></button>
+                            </div>
+
+                            <!-- Diapositivas: pon tus imágenes aquí -->
+                            <div class="carousel-inner rounded">
+                                <!-- 1. Carrusel Tank 1 -->
+                                <div class="carousel-item active">
+                                    <div class="ratio ratio-1x1 bg-dark">
+                                        <!-- PON AQUÍ TU IMAGEN DE CARRUSEL 1 -->
+                                        <img src="imagenes/300.jpg" alt="Tank Carrusel 1" class="w-100 h-100 object-fit-cover">
+                                    </div>
+                                    <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded py-2">
+                                        <h6 class="fw-bold mb-0">GWM Tank 300</h6>
+                                        <small class="text-light">Espacio listo para imagen</small>
+                                    </div>
+                                </div>
+
+                                <!-- 2. Carrusel Tank 2 -->
+                                <div class="carousel-item">
+                                    <div class="ratio ratio-1x1 bg-dark">
+                                        <!-- PON AQUÍ TU IMAGEN DE CARRUSEL 2 -->
+                                        <img src="imagenes/500.jpg" alt="Tank Carrusel 2" class="w-100 h-100 object-fit-cover">
+                                    </div>
+                                    <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded py-2">
+                                        <h6 class="fw-bold mb-0">GWM Tank 500</h6>
+                                        <small class="text-light">Espacio listo para imagen</small>
+                                    </div>
+                                </div>
+
+                                <!-- 3. Carrusel Tank 3 -->
+                                <div class="carousel-item">
+                                    <div class="ratio ratio-1x1 bg-dark">
+                                        <!-- PON AQUÍ TU IMAGEN DE CARRUSEL 3 -->
+                                        <img src="imagenes/400.jpg" alt="Tank Carrusel 3" class="w-100 h-100 object-fit-cover">
+                                    </div>
+                                    <div class="carousel-caption d-block bg-dark bg-opacity-75 rounded py-2">
+                                        <h6 class="fw-bold mb-0">GWM Tank 400</h6>
+                                        <small class="text-light">Espacio listo para imagen</small>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Botones Anterior y Siguiente -->
+                            <button class="carousel-control-prev" type="button" data-bs-target="#carruselTankHero" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                                <span class="visually-hidden">Anterior</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#carruselTankHero" data-bs-slide="next">
+                                <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                                <span class="visually-hidden">Siguiente</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Modelos Tank -->
+    <section id="modelos" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-6 fw-bold mb-3">Nuestros Todo Terreno Tank</h2>
+                <p class="lead text-muted">Opciones 4x4 pensadas para caminos difíciles y rutas largas</p>
+            </div>
+
+            <div class="row g-4">
+                <!-- TARJETA 1: TANK 300 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-header bg-primary text-white fw-bold d-flex justify-content-between align-items-center">
+                            <span><i class="bi bi-compass me-2"></i>GWM Tank 300</span>
+                            <span class="badge bg-light text-primary">Off-Road</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="ratio ratio-16x9 bg-dark rounded overflow-hidden mb-3">
+                                <!-- PON AQUÍ TU IMAGEN DEL TANK 300 -->
+                                <img src="imagenes/300-1.jpg" alt="GWM Tank 300" class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <h5 class="card-title fw-bold">Tank 300</h5>
+                            <p class="card-text text-muted small">
+                                Estilo clásico y robusto con capacidad todoterreno para ripio, tierra, ascensos y rutas exigentes.
+                            </p>
+                            <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                                <span class="badge bg-primary">4x4 · Gasolina</span>
+                                <a href="tank300.html" class="btn btn-sm btn-outline-primary fw-bold">Consultar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TARJETA 2: TANK 500 -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-header bg-dark text-white fw-bold d-flex justify-content-between align-items-center">
+                            <span><i class="bi bi-shield-check me-2"></i>GWM Tank 500</span>
+                            <span class="badge bg-light text-dark">4x4 Superior</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="ratio ratio-16x9 bg-dark rounded overflow-hidden mb-3">
+                                <!-- PON AQUÍ TU IMAGEN DEL TANK 500 -->
+                                <img src="imagenes/500-1.jpg" alt="GWM Tank 500" class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <h5 class="card-title fw-bold">Tank 500</h5>
+                            <p class="card-text text-muted small">
+                                Mayor tamaño, presencia imponente y comodidad interior para combinar rutas exigentes con viajes largos.
+                            </p>
+                            <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                                <span class="badge bg-dark">4x4 · Gasolina</span>
+                                <a href="tank500.html" class="btn btn-sm btn-outline-dark fw-bold">Consultar</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TARJETA 3: ENFOQUE OFF-ROAD -->
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm h-100">
+                        <div class="card-header bg-info text-dark fw-bold d-flex justify-content-between align-items-center">
+                            <span><i class="bi bi-terrain me-2"></i>Desempeño 4x4</span>
+                            <span class="badge bg-dark text-white">Ruta Exigente</span>
+                        </div>
+                        <div class="card-body d-flex flex-column">
+                            <div class="ratio ratio-16x9 bg-dark rounded overflow-hidden mb-3">
+                                <!-- PON AQUÍ TU IMAGEN ADICIONAL TANK -->
+                                <img src="imagenes/400-1.jpg" alt="Desempeño Todo Terreno Tank" class="w-100 h-100 object-fit-cover">
+                            </div>
+                            <h5 class="card-title fw-bold">Listos para el Camino</h5>
+                            <p class="card-text text-muted small">
+                                Estructura resistente, buena altura libre y tracción pensada para salir del asfalto con seguridad.
+                            </p>
+                            <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                                <span class="badge bg-info text-dark">4x4 · Gasolina</span>
+                                <a href="tank400.html" class="btn btn-sm btn-outline-info fw-bold text-dark">Ver Más</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Testimonios -->
+    <section id="testimonios" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-6 fw-bold mb-3">Comentarios de Usuarios</h2>
+                <p class="lead text-muted">Lo que se valora en la línea Todo Terreno</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm h-100 p-4">
+                        <div class="text-warning mb-3">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="card-text mb-4">
+                            "El Tank 300 llama la atención por su estética clásica todoterreno y postura firme en camino."
+                        </p>
+                        <div>
+                            <h6 class="mb-0">GWM Tank 300</h6>
+                            <small class="text-muted">Estilo y tracción</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm h-100 p-4">
+                        <div class="text-warning mb-3">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="card-text mb-4">
+                            "El Tank 500 aporta presencia grande, buen espacio y comodidad para viajes exigentes."
+                        </p>
+                        <div>
+                            <h6 class="mb-0">GWM Tank 500</h6>
+                            <small class="text-muted">Potencia y confort</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="card shadow-sm h-100 p-4">
+                        <div class="text-warning mb-3">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                        <p class="card-text mb-4">
+                            "Ideales para quienes buscan un todoterreno con carácter en rutas de tierra, ripio y altura."
+                        </p>
+                        <div>
+                            <h6 class="mb-0">Línea Todo Terreno</h6>
+                            <small class="text-muted">Respaldo fuera de ruta</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 bg-dark text-white mt-auto">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h3 class="mb-4">
+                        <i class="bi bi-compass me-2"></i>Todo Terreno Tank
+                    </h3>
+                    <p class="text-muted">
+                        Modelos todoterreno Tank en una sola vista.
+                    </p>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-whatsapp fs-4"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="mb-4">Modelos</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="tank300.html" class="text-muted text-decoration-none">GWM Tank 300</a></li>
+                        <li class="mb-2"><a href="tank500.html" class="text-muted text-decoration-none">GWM Tank 500</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-4">
+                    <h5 class="mb-4">Navegación</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="gwm.html" class="text-muted text-decoration-none">Líneas GWM</a></li>
+                        <li class="mb-2"><a href="index.html" class="text-muted text-decoration-none">Inicio General</a></li>
+                        <li class="mb-2"><a href="#modelos" class="text-muted text-decoration-none">Ver Modelos</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <hr class="my-4 bg-secondary">
+
+            <div class="text-center text-muted">
+                <p class="mb-0">© 2026 Línea Todo Terreno GWM Tank. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS por internet (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
